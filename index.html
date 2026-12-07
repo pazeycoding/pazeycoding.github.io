@@ -359,18 +359,19 @@ Thanks again Paisley!"</p>
 
     <div class="contact-container">
 
-        <div class="contact-form">
-            <form action="https://formsubmit.co/pazeycoding@gmail.com" method="POST">
-                <input type="hidden" name="_next"
-       value="https://pazeycoding.com/thank-you.html">
+         <div class="contact-form">
+            <form action="https://api.web3forms.com/submit" method="POST">
+                  <input type="hidden" name="access_key" value="8b001934-242e-4415-b0d7-5d74ca5eb717">
 
-                <!-- FormSubmit Settings -->
-                <input type="hidden" name="_subject" value="New Website Inquiry - Pazey Coding & Development">
-                <input type="hidden" name="_captcha" value="true">
-                <input type="hidden" name="_template" value="table">
+    <!-- Redirect to Custom Thank You Page -->
+    <input type="hidden" name="redirect" value="https://pazeycoding.com/thank-you.html">
 
-                <!-- Optional: Redirect to a thank-you page after submission -->
-                <!-- <input type="hidden" name="_next" value="https://yourwebsite.com/thank-you.html"> -->
+    <!-- Email Subject -->
+    <input type="hidden" name="subject" value="New Website Inquiry - Pazey Coding & Development">
+
+    <!-- Email Template -->
+    <input type="hidden" name="from_name" value="Pazey Coding & Development">
+
 
                 <div class="form-group">
                     <label for="name">Name</label>
